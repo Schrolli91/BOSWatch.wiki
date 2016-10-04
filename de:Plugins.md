@@ -6,7 +6,7 @@
 * Pushover
 * SMS
 * Sms77
-* [Telegran](https://github.com/Schrolli91/BOSWatch/wiki/de:Plugin:Telegram)
+* [[Telegram|de:Plugins:Telegram]]
 * eMail
 * firEmergency
 * httpRequest
