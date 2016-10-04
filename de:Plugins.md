@@ -1,3 +1,14 @@
 # Plugins für BOSWatch
 
-_Tabellarische Übersicht und Erläuterung zu den einzelnen Plugins_
+* BosMon
+* FFAgent
+* MySQL
+* Pushover
+* SMS
+* Sms77
+* Telegram
+* eMail
+* firEmergency
+* httpRequest
+* jsonSocket
+* notifyMyAndroif
