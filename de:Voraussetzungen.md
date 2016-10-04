@@ -5,7 +5,7 @@ Der Betrieb von BOSWatch hat keine besonders hohen Ansprüche an Hard- und/oder 
 * Hardware
 Ein Raspberry Pi ist zum Dekodieren vollkommen ausreichend; die einfache Dekodierung und die Nutzung der Plugins erzeugt eine Last von etwa _x_ %.
 
-Es sollte mindestens ein USB-Port zur Verfügung stehen, ein Netzwerkanschluss ist für die Installation notwendig.
+Es sollte mindestens ein USB-Port zur Verfügung stehen, eine Internetverbindung ist für die Installation notwendig.
 
 Einige Plugins haben besondere Anforderungen an die Hardware oder benötigen zusätzliche Komponenten, dies ist auf der [[Pluginübersicht|de:Plugins]] dargestellt.
 
