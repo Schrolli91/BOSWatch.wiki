@@ -9,6 +9,8 @@ In diesem Wiki sind alle Informationen und Hinweise rund um Installation und Nut
 3. [[Nutzung|de:Nutzung]]
 4. [[FAQ / Troubleshooting|de:FAQ]]
 
+Für die technisch versierten Nutzer findet sich unter [[Funktionsweise|de:Funktionsweise]] eine ausführliche Erläuterung über die Funktion von BOSWatch in Zusammenhang mit anderer Software.
+
 ***
 
 ## Welcome to the BOSWatch wiki!
