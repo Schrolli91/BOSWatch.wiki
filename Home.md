@@ -4,9 +4,10 @@ _(see english version below)_
 
 In diesem Wiki sind alle Informationen und Hinweise rund um Installation und Nutzung von BOSWatch hinterlegt. Es gliedert sich wie folgt:
 
-1. [[Installation|de:Installation]]
-2. [[Nutzung|de:Nutzung]]
-3. [[FAQ / Troubleshooting|de:FAQ]]
+1. [[Voraussetzungen|de:Voraussetzungen]]
+2. [[Installation|de:Installation]]
+3. [[Nutzung|de:Nutzung]]
+4. [[FAQ / Troubleshooting|de:FAQ]]
 
 ***
 
