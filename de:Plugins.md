@@ -4,7 +4,7 @@ Plugin | Funktion | FMS | ZVEI | POC
 --- | --- | --- | --- | ---
 BosMon | | <ul><li> [x] </li></ul>| <ul><li> [x] </li></ul>| <ul><li> [x] </li></ul>
 FFAgent | | <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>
-MySQL | | <ul><li> [x] </li></ul>| <ul><li> [x] </li></ul>| <ul><li> [x] </li></ul>
+[[MySQL|de:Plugins:MySQL]] | | <ul><li> [x] </li></ul>| <ul><li> [x] </li></ul>| <ul><li> [x] </li></ul>
 Pushover | | <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>
 SMS | | <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>
 Sms77 | | <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>
