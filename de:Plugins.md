@@ -6,7 +6,7 @@
 * Pushover
 * SMS
 * Sms77
-* Telegram
+* [Telegran](de:Plugin:Telegram)
 * eMail
 * firEmergency
 * httpRequest
