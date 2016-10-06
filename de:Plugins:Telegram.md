@@ -9,6 +9,7 @@ Dann muss die Chat-ID per CLI ermittlet werden, siehe auch [Telegram: How-do-I-c
 
 # Funktionsweise
 Das Plugin nimmt die empfangenen Daten entgegen. Der BOT agiert als Sender und verschickt die Daten als Nachricht in die Gruppe.
+
 Optional kann die mit einem speziellen RIC empfangene Adresse extrahiert und aus Googles Kartendienst als Bild bzw. als Telegram Standortinformation verschickt werden.
 
 # Konfiguration
