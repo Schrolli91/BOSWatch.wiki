@@ -14,7 +14,8 @@ Folgende DVB-Sticks wurden erfolgreich mit BOSWatch getestet:
 
 Produktname | Chip | Funktion | Quelle
 --- | --- | --- | ---
-foo | RTL2832u | i.O. | Amazon
+Salcar TV Stick DVB-T | RTL2832u | i.O. | [Amazon](https://www.amazon.de/gp/product/B00FVGOMIO/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
+TV28T v2 USB DVB-T & RTL-SDR Receiver | RTL2832u |  schlecht | [Amazon](https://www.amazon.de/gp/product/B00NOP0P6W/ref=oh_aui_detailpage_o02_s02?ie=UTF8&psc=1)
 
 ## Software
 
