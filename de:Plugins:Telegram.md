@@ -6,7 +6,7 @@ Plugin, um empfangene Nachrichten mit dem Instant-Messaging-Dienst [Telegram](ht
 * Telegram BOT-Token. Erhält man mit Erstellen eines BOTs vom BotFather.
 * Telegram Chat-ID. Zuerst wird eine neue Gruppe erstellt. Zu dieser Gruppe wird der BOT als Teilnehmer hinzugefügt. 
 Dann muss die Chat-ID per CLI ermittlet werden, siehe auch [Telegram: How-do-I-create-a-BOT](https://core.telegram.org/bots#3-how-do-i-create-a-bot).
-* Python Bibliotek [googlemaps](https://github.com/minglongzzz/GoogleMaps2.43) _(optional)_
+* Python Bibliothek [googlemaps](https://github.com/minglongzzz/GoogleMaps2.43) _(optional)_
 * Google API Key _(optional)_
 
 # Funktionsweise
