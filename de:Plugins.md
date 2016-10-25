@@ -2,15 +2,15 @@
 
 Plugin | Funktion | FMS | ZVEI | POC
 --- | --- | --- | --- | ---
-BosMon | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-FFAgent | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-[[MySQL|de:Plugins:MySQL]] | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-Pushover | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-SMS | | <ul><li> :x: </li></ul>| <ul><li> :x: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-Sms77 | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-[[Telegram|de:Plugins:Telegram]] | | <ul><li> :x: </li></ul>| <ul><li> :x: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-eMail | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-firEmergency | | <ul><li> :x: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-httpRequest | | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-jsonSocket| | <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>| <ul><li> :white_check_mark: </li></ul>
-notifyMyAndroid | | <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>| <ul><li> [ ] </li></ul>
+BosMon | | :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+FFAgent | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+[[MySQL|de:Plugins:MySQL]] | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+Pushover | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+SMS | |  :x: |  :x: |  :white_check_mark: 
+Sms77 | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+[[Telegram|de:Plugins:Telegram]] | |  :x: |  :x: |  :white_check_mark: 
+eMail | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+firEmergency | |  :x: |  :white_check_mark: |  :white_check_mark: 
+httpRequest | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
+jsonSocket| |   |  :white_check_mark: |  :white_check_mark: 
+notifyMyAndroid | |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
