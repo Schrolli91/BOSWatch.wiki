@@ -16,6 +16,8 @@ Produktname | Chip | Funktion | Quelle
 --- | --- | --- | ---
 Salcar TV Stick DVB-T | RTL2832u | i.O. | [Amazon](https://www.amazon.de/gp/product/B00FVGOMIO/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
 TV28T v2 USB DVB-T & RTL-SDR Receiver | RTL2832u |  schlecht | [Amazon](https://www.amazon.de/gp/product/B00NOP0P6W/ref=oh_aui_detailpage_o02_s02?ie=UTF8&psc=1)
+TOOGOO(R) DVB-T Stick RTL-SDR + DAB + FM R820T | R820T + RTL2832U Chip | i.O. | [Amazon]
+https://www.amazon.de/TOOGOO-USB2-0-Digital-TV-Tuner-Recorder-Empfaenger-Stick-RTL-SDR/dp/B01535B2LW/
 
 ## Software
 
