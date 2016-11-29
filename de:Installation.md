@@ -22,3 +22,9 @@ Parameter | zulässige Werte | Funktion
 --- | --- | ---
 -r / --reboot | y/yes oder n/no | Reboot nach Installation ja oder nein (default)
 -b / --branch | dev | Installiert den Dev-Branch (Achtung: experimentell)
+
+## Letzte Feinarbeiten
+
+Die zum Empfang verwendeten DVB-T-Sticks haben produktionsbedingt einen gewissen Frequenzdrift; je nach Ausmaß kann es notwendig sein, diesen zu bestimmen und im Aufruf des Programms als Korrekturparameter einzusetzen.
+
+Eine sehr gute Anleitung zum Kalibrieren des Sticks ist unter [dieser Adresse](https://www.turais.de/ein-rtl_sdr-mit-kalibrate-sdr-kalibrieren/) beschrieben.
