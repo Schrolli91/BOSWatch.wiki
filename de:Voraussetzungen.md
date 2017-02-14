@@ -27,6 +27,8 @@ TV28T v2 USB DVB-T & RTL-SDR Receiver | RTL2832u | |  schlecht | [Amazon](https:
 TOOGOO(R) DVB-T Stick RTL-SDR + DAB + FM R820T | R820T + RTL2832U Chip | | i.O. | [Amazon](https://www.amazon.de/TOOGOO-USB2-0-Digital-TV-Tuner-Recorder-Empfaenger-Stick-RTL-SDR/dp/B01535B2LW/)
 Generic | RTL2832U/R820T2 | 0x0dba:0x2838 | i.O. | eBay
 R820T2 RTL-SDR | R820T2 (?) | 0x0bda:0x2838 | i.O. | [rtl-sdr.com](http://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/)
+NooElec NESDR mini | | | i.O |	
+NooElec NESDR Smart | | | i.O |	
 ## Software
 
 BOSWatch ist in Python geschrieben und wäre für sich gesehen auf diversen Plattformen lauffähig; die vorangehenden Tools zur Steuerung des SDR und die Auswertung der Meldungen erfordern jedoch den Einsatz von Linux als Betriebssystem.
