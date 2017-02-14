@@ -1,4 +1,4 @@
-**Hardware**
+# **Hardware**
 
 Jeder Stick, welcher einen RTL2838 Chip enthält **_sollte_** nutzbar sein. Allerdings gibt es hier einige Dinge die man beachten sollte. Der günstige Stick, meist über eBay aus China zu beziehen, kann einen sehr hohen Frequenzdrift haben. Dieser muss ermittelt und per Parameter an BOSWatch übergeben. Dies geschieht mit der Funktion "-e <PPM>".
 Solltet Ihr eine hohe und zusätzlich negative Abweichung haben, kann die Dekodierung evtl. nicht funktionieren.
