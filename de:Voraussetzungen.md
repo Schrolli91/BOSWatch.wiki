@@ -19,7 +19,8 @@ Terratec NOXON DAB/DAB+ Stick rev.2 | RTL2832u (Elonics E4000) | 0x0ccd:0x00e0 |
 Salcar TV Stick DVB-T | RTL2832u | | i.O. | [Amazon](https://www.amazon.de/gp/product/B00FVGOMIO/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
 TV28T v2 USB DVB-T & RTL-SDR Receiver | RTL2832u | |  schlecht | [Amazon](https://www.amazon.de/gp/product/B00NOP0P6W/ref=oh_aui_detailpage_o02_s02?ie=UTF8&psc=1)
 TOOGOO(R) DVB-T Stick RTL-SDR + DAB + FM R820T | R820T + RTL2832U Chip | | i.O. | [Amazon](https://www.amazon.de/TOOGOO-USB2-0-Digital-TV-Tuner-Recorder-Empfaenger-Stick-RTL-SDR/dp/B01535B2LW/)
-Generic | RTL2832U/R820T2 | 0DBA:2838 | i.O. | eBay
+Generic | RTL2832U/R820T2 | 0x0dba:0x2838 | i.O. | eBay
+R820T2 RTL-SDR | R820T2 (?) | 0x0bda:0x2838 | i.O. | [rtl-sdr.com](http://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/)
 ## Software
 
 BOSWatch ist in Python geschrieben und wäre für sich gesehen auf diversen Plattformen lauffähig; die vorangehenden Tools zur Steuerung des SDR und die Auswertung der Meldungen erfordern jedoch den Einsatz von Linux als Betriebssystem.
