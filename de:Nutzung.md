@@ -21,3 +21,7 @@ Parameter | Funktion | Wertebereich | Standardwert | Hinweise | erforderlich
 `-v / --verbose` | Debugausgaben anzeigen (s. Config) | set / not set | not set | Wenn gesetzt, werden Ausgaben in Abhängigkeit vom Debuglevel in der `config.ini` angezeigt | nein
 `-q / --quiet` | Alle Ausgaben ausbleben | set / not set | not set | Wenn gesetzt, werden Informationen nur in Logfiles geschrieben | nein
 `-t / --test` | Testmodus | set / not set | not set | Wenn gesetzt, wird als Eingabe die Datei `testdata/testdata.txt` verwendet; erforderliche Parameter müssen trotzdem gesetzt werden!
+
+## Konfigurationsdatei
+
+Da die Konfiguration mittels Datei sehr umfangreich ist, wurde die Beschreibung ausgelagert.
