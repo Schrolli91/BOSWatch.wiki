@@ -23,7 +23,7 @@ Parameter | zulässige Werte | Funktion
 -r / --reboot | y/yes oder n/no | Reboot nach Installation ja oder nein (default)
 -b / --branch | dev | Installiert den Dev-Branch (Achtung: experimentell)
 
-## Letzte Feinarbeiten
+## Kalibrieren des DVB-Stick
 
 Die zum Empfang verwendeten DVB-T-Sticks haben produktionsbedingt einen gewissen Frequenzdrift; je nach Ausmaß kann es notwendig sein, diesen zu bestimmen und im Aufruf des Programms als Korrekturparameter einzusetzen.
 
