@@ -8,7 +8,7 @@ FFAgent | Daten für FFAgent bereitstellen |  :white_check_mark: |  :white_check
 Pushover | Daten via Pushover versenden |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
 SMS | SMS versenden (eigener Stick) |  :x: |  :x: |  :white_check_mark: 
 Sms77 | SMS versenden (Webdienst) |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
-[[Telegram|de:Plugins:Telegram]] | Daten via Telegram versenden|  :white_check_mark: |  :white_check_mark: |  🚶 hite_check_mark: 
+[[Telegram|de:Plugins:Telegram]] | Daten via Telegram versenden|  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
 [[eMail|de:Plugins:eMail]] | Daten mittels E-Mail versenden |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
 firEmergency | Daten für firEmergency bereistellen |  :x: |  :white_check_mark: |  :white_check_mark: 
 httpRequest | Einen http-Request aufrufen |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
