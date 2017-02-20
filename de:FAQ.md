@@ -5,6 +5,7 @@ Auch in einem gut gewarteten und getesteten Softwarepaket kann es Fehler geben; 
 **Wichtig** Fragen bitte in den [Issues](https://github.com/Schrolli91/BOSWatch/issues) stellen!
 
 ### cannot load plugin: MySQL
+**Wird nach erscheinen des MySQL Install-Scripts überflüssig**
 
 Hierfür muss das Python MySQL-Plugin installiert werden. Dazu wird folgender Befehl auf der Konsole ausgeführt:
 ```
