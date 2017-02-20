@@ -36,7 +36,10 @@ An dieser Stelle wird die **Absenderkennung** (_from_) festgelegt. Dies kann
 2. in der Form bspw. 'Alarmsystem FF XYZ <alarm@ff-xyz.de' 
 geschehen.
 
-Die **An-Adressaten** (_to_) werden als kommagetrennte Liste eingetragen.
+Die **An-Adressaten** (_to_) werden als kommagetrennte Liste eingetragen; auch hier kann dies
+1. in Form einer einfachen Mailadresse 'alarm@ff-xyz.de' oder
+2. in der Form bspw. 'Alarmsystem FF XYZ <alarm@ff-xyz.de' 
+geschehen.
 
 Die E-Mail wird mit der **Priorität** 'hoch' (_urgent_) verschickt.
 
