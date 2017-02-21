@@ -4,10 +4,6 @@
 
 Die Nutzung von BOSWatch unterscheidet sich zum Einen in die Grundfunktionalität, das Auswerten von Meldungen, als auch die zusätzlichen Funktionen, die durch diverse [[Plugins|de:Plugins]] realisiert sind. 
 
-## Erste Inbetriebnahme
-
-Zum lauffähigen Betrieb ist u.a. auch eine existierende Datei `config/config.ini` erforderlich. Das Fehlen dieser Datei wird bei einem Startversuch des Programms angezeigt.
-
 ## Programmparameter
 Die Einstellung von Frequenz, Decoder etc. wird mittels Parametern beim Programmstart realisiert. Die nachfolgende Liste zeigt die zur Verfügung stehenden Parametern, einige (**fett gedruckte**) sind zwingend notwendig.
 
@@ -23,7 +19,3 @@ Parameter | Funktion | Wertebereich | Standardwert | Hinweise | erforderlich
 `-v / --verbose` | Debugausgaben anzeigen (s. Config) | set / not set | not set | Wenn gesetzt, werden Ausgaben in Abhängigkeit vom Debuglevel in der `config.ini` angezeigt | nein
 `-q / --quiet` | Alle Ausgaben ausbleben | set / not set | not set | Wenn gesetzt, werden Informationen nur in Logfiles geschrieben | nein
 `-t / --test` | Testmodus | set / not set | not set | Wenn gesetzt, wird als Eingabe die Datei `testdata/testdata.txt` verwendet; erforderliche Parameter müssen trotzdem gesetzt werden!
-
-## Konfigurationsdatei
-
-Da die Konfiguration mittels Datei sehr umfangreich ist, wurde die Beschreibung ausgelagert.
