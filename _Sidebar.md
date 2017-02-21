@@ -1,4 +1,5 @@
 ![](https://github.com/Schrolli91/BOSWatch/blob/develop/boswatch.png)
+* [Hauptseite](https://github.com/Schrolli91/BOSWatch/wiki)
 
 * [Was ist BOSWatch](https://github.com/Schrolli91/BOSWatch/wiki/de%3AWas-ist-BOSWatch)
     * [Voraussetzungen](https://github.com/Schrolli91/BOSWatch/wiki/de%3AVoraussetzungen)
