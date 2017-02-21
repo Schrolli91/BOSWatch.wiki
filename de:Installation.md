@@ -23,6 +23,10 @@ Parameter | zulässige Werte | Funktion
 -r / --reboot | y/yes oder n/no | Reboot nach Installation ja oder nein (default)
 -b / --branch | beta oder dev | Installiert einen anderen Branch (dev nicht empfohlen!)
 
+**master** ist der stabile, zur allgemeinen Nutzung vorgesehene Branch
+**beta** kann Fehler enthalten und ist nur zum Testen neuer Features gedacht (nicht im Produktiveinsatz empfohlen)
+**develop** ist der aktuelle Entwicklungs-Branch (Nur für Entwickler empfohlen)
+
 ## Kalibrieren des DVB-Stick
 
 Die zum Empfang verwendeten DVB-T-Sticks haben Produktions bedingt einen gewissen Frequenzdrift; je nach Ausmaß kann es notwendig sein, diesen zu bestimmen und im Aufruf des Programms als Korrekturparameter einzusetzen.
