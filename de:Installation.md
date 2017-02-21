@@ -21,7 +21,7 @@ Ohne Angabe weiterer Parameter wird das Programm nach `/opt/boswatch` installier
 Parameter | zulässige Werte | Funktion
 --- | --- | ---
 -r / --reboot | y/yes oder n/no | Reboot nach Installation ja oder nein (default)
--b / --branch | dev | Installiert den Dev-Branch (Achtung: experimentell)
+-b / --branch | beta oder dev | Installiert einen anderen Branch (dev nicht empfohlen!)
 
 ## Kalibrieren des DVB-Stick
 
