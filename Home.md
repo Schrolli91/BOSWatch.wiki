@@ -7,11 +7,11 @@ _(see english version below)_
 
 In diesem Wiki sind alle Informationen und Hinweise rund um Installation und Nutzung von BOSWatch hinterlegt. Es gliedert sich wie folgt:
 
-    * [Voraussetzungen](https://github.com/Schrolli91/BOSWatch/wiki/de%3AVoraussetzungen)
-    * [Installation](https://github.com/Schrolli91/BOSWatch/wiki/de%3AInstallation)
-    * [Konfiguration](https://github.com/Schrolli91/BOSWatch/wiki/de%3AKonfiguration)
-3. [Nutzung](https://github.com/Schrolli91/BOSWatch/wiki/de%3ANutzung)
-4. [[FAQ / Troubleshooting|de:FAQ]]
+1. [Voraussetzungen](https://github.com/Schrolli91/BOSWatch/wiki/de%3AVoraussetzungen)
+2. [Installation](https://github.com/Schrolli91/BOSWatch/wiki/de%3AInstallation)
+3. [Konfiguration](https://github.com/Schrolli91/BOSWatch/wiki/de%3AKonfiguration)
+4. [Nutzung](https://github.com/Schrolli91/BOSWatch/wiki/de%3ANutzung)
+5. [[FAQ / Troubleshooting|de:FAQ]]
 
 Für die technisch versierten Nutzer findet sich unter [[Funktionsweise|de:Funktionsweise]] eine ausführliche Erläuterung über die Funktion von BOSWatch in Zusammenhang mit anderer Software.
 
