@@ -1,6 +1,6 @@
 ![](https://github.com/Schrolli91/BOSWatch/blob/develop/boswatch.png)
 
-* Was ist BOSWatch
+* [Was ist BOSWatch](https://github.com/Schrolli91/BOSWatch/wiki/de%3ABOSWatch)
 
 * Installation und Nutzung
     * [Voraussetzungen](https://github.com/Schrolli91/BOSWatch/wiki/de%3AVoraussetzungen)
