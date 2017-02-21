@@ -1,6 +1,8 @@
 # Nutzung
 
-**WARNHINWEIS auf Beachtung der Gesetzeslage bei Nutzung einfügen !**
+**Es wird darauf hingewiesen, dass für die Teilnahme am BOS-Funk nur nach den Technischen Richtlinien der BOS zugelassene Funkanlagen verwendet werden dürfen.**
+**Der BOS-Funk ist ein nichtöffentlicher mobiler Landfunk. Privatpersonen gehören nicht zum Kreis der berechtigten Funkteilnehmer.** _(Quelle: TR-BOS)_
+***
 
 Die Nutzung von BOSWatch unterscheidet sich zum Einen in die Grundfunktionalität, das Auswerten von Meldungen, als auch die zusätzlichen Funktionen, die durch diverse [[Plugins|de:Plugins]] realisiert sind. 
 
