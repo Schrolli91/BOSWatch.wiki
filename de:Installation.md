@@ -23,7 +23,7 @@ Parameter | zulässige Werte | Funktion
 --- | --- | ---
 -r / --reboot | - | Reboot nach Installation (Ohne Angabe: Kein Reboot)
 -b / --branch | beta oder dev | Installiert einen anderen Branch (dev nicht empfohlen!)
--p / --path | /your/path | Installiert BOSWatch in andere Verzeichnis (nicht empfohlen!)
+-p / --path | /your/path | Installiert in ein anderes Verzeichnis (nicht empfohlen!)
 
 - **master** ist der stabile, zur allgemeinen Nutzung vorgesehene Branch
 - **beta** kann Fehler enthalten und ist nur zum Testen neuer Features gedacht (nicht im Produktiveinsatz empfohlen)
