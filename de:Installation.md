@@ -25,6 +25,6 @@ Parameter | zulässige Werte | Funktion
 
 ## Kalibrieren des DVB-Stick
 
-Die zum Empfang verwendeten DVB-T-Sticks haben produktionsbedingt einen gewissen Frequenzdrift; je nach Ausmaß kann es notwendig sein, diesen zu bestimmen und im Aufruf des Programms als Korrekturparameter einzusetzen.
+Die zum Empfang verwendeten DVB-T-Sticks haben Produktions bedingt einen gewissen Frequenzdrift; je nach Ausmaß kann es notwendig sein, diesen zu bestimmen und im Aufruf des Programms als Korrekturparameter einzusetzen.
 
 Eine sehr gute Anleitung zum Kalibrieren des Sticks ist unter [dieser Adresse](https://www.turais.de/ein-rtl_sdr-mit-kalibrate-sdr-kalibrieren/) beschrieben.
