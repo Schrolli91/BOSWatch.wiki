@@ -1,3 +1,7 @@
+Sollte bei Gelegenheit übersetzt bzw. neu aufgesetzt werden!
+
+***
+
 ## How to Code your own plugin:
 
 More information and a little Tutorial coming soon!
