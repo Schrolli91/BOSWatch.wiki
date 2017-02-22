@@ -1,5 +1,8 @@
 # Plugins für BOSWatch
 
+Hier finden Sie eine Liste alle verfügbaren Plugins und ihrer bisher implementierten Funktion.
+Die Plugins müssen separat in der config.ini aktiviert werden.
+
 Plugin | Funktion | FMS | ZVEI | POC
 --- | --- | --- | --- | ---
 BosMon | Daten für BosMon bereitstellen | :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
