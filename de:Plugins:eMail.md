@@ -34,7 +34,7 @@ Sollten Anmeldedaten (**Benutzername** und **Passwort**) für den Mailserver erf
 An dieser Stelle wird die **Absenderkennung** (_from_) festgelegt sowie die **An-Adressaten** (_to_) als kommagetrennte Liste eingetragen; dies kann in beiden Fällen
 
 1. in Form einer einfachen Mailadresse 'alarm@ff-xyz.de' oder
-2. in der Form bspw. 'Alarmsystem FF XYZ <alarm@ff-xyz.de>' 
+2. in der Form bspw. 'Alarmsystem FF XYZ <alarm@ff-xyz.de&#62;' 
 
 geschehen.
 
