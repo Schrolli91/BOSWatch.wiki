@@ -8,6 +8,6 @@
     * [Nutzung](https://github.com/Schrolli91/BOSWatch/wiki/de%3ANutzung)
 
 * [Plugins](https://github.com/Schrolli91/BOSWatch/wiki/de:Plugins)
-    * [Plugin entwickeln](https://github.com/Schrolli91/BOSWatch/wiki/de%3Plugin-entwickeln)
+    * [Plugin entwickeln](https://github.com/Schrolli91/BOSWatch/wiki/de:Plugin-entwickeln)
 
 * [FAQ](https://github.com/Schrolli91/BOSWatch/wiki/de%3AFAQ)
