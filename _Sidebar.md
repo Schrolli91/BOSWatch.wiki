@@ -8,6 +8,9 @@
     * [Nutzung](https://github.com/Schrolli91/BOSWatch/wiki/de%3ANutzung)
 
 * [Plugins](https://github.com/Schrolli91/BOSWatch/wiki/de:Plugins)
+    * [MySQL](https://github.com/Schrolli91/BOSWatch/wiki/de%3APlugins%3AMySQL)
+    * [Telegram](https://github.com/Schrolli91/BOSWatch/wiki/de%3APlugins%3ATelegram)
+    * [eMail](https://github.com/Schrolli91/BOSWatch/wiki/de%3APlugins%3AeMail)
     * [Plugin entwickeln](https://github.com/Schrolli91/BOSWatch/wiki/de:Plugin-entwickeln)
 
 * [FAQ](https://github.com/Schrolli91/BOSWatch/wiki/de%3AFAQ)
