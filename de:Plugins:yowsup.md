@@ -3,7 +3,7 @@
 Plugin um Meldungen über WhatsApp zu versenden.
 
 ## 1. Allgemeines:
-Yowsup ist eine Linux Libary mit dessen man WhatsApp Nachrichten versendet werden können. 
+[Yowsup](https://github.com/tgalal/yowsup) ist eine Linux Libary mit dessen man WhatsApp Nachrichten versendet werden können. 
 [Hier](https://www.johannespetz.de/yowsup-cli-linux-whatsapp-nachrichten-verschicken/) gibt es nochmal eine ausführliche Erklärung für die Installation und sonstige Nutzung,
 
 ## 2. Installation:
