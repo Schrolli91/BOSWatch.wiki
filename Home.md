@@ -3,8 +3,6 @@
 **Es wird darauf hingewiesen, dass für die Teilnahme am BOS-Funk nur nach den Technischen Richtlinien der BOS zugelassene Funkanlagen verwendet werden dürfen.**
 **Der BOS-Funk ist ein nichtöffentlicher mobiler Landfunk. Privatpersonen gehören nicht zum Kreis der berechtigten Funkteilnehmer.** _(Quelle: TR-BOS)_
 
-_(see english version below)_
-
 In diesem Wiki sind alle Informationen und Hinweise rund um Installation und Nutzung von BOSWatch hinterlegt. Zur einfachen Navigation nutzen Sie bitte das Sidebar Menü auf der rechten Seite.
 
 Für die technisch versierten Nutzer findet sich unter [[Funktionsweise|de:Funktionsweise]] eine ausführliche Erläuterung über die Funktion von BOSWatch in Zusammenhang mit anderer Software.
