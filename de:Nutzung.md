@@ -20,4 +20,4 @@ Parameter | Funktion | Wertebereich | Standardwert | Hinweise | erforderlich
 `-u / --usevarlog` | Ort der Log-Datei ändern | set / not set | not set | Wenn gesetzt, werden Logdateien in `var/log/boswatch` abgelegt (erfordert `su`-Rechte) | nein 
 `-v / --verbose` | Debugausgaben anzeigen (s. Config) | set / not set | not set | Wenn gesetzt, werden Ausgaben in Abhängigkeit vom Debuglevel in der `config.ini` angezeigt | nein
 `-q / --quiet` | Alle Ausgaben ausbleben | set / not set | not set | Wenn gesetzt, werden Informationen nur in Logfiles geschrieben | nein
-`-t / --test` | Testmodus | set / not set | not set | Wenn gesetzt, wird als Eingabe die Datei `testdata/testdata.txt` verwendet; erforderliche Parameter müssen trotzdem gesetzt werden!
+`-t / --test` | Testmodus | set / not set | not set | Wenn gesetzt, wird als Eingabe die Datei `citest/testdata.txt` verwendet; erforderliche Parameter müssen trotzdem gesetzt werden!
