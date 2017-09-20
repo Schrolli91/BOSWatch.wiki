@@ -9,6 +9,8 @@ Die Nutzung von BOSWatch unterscheidet sich zum Einen in die Grundfunktionalitä
 ## Programmparameter
 Die Einstellung von Frequenz, Decoder etc. wird mittels Parametern beim Programmstart realisiert. Die nachfolgende Liste zeigt die zur Verfügung stehenden Parametern, einige (**fett gedruckte**) sind zwingend notwendig.
 
+Beispiel `sudo python boswatch.py -f 85.235M -a FMS ZVEI`
+
 Parameter | Funktion | Wertebereich | Standardwert | Hinweise | erforderlich
 --- | --- | --- | --- | --- | ---
 **`-f / --freq`** | Zu dekodierende Frequenz in Hz | _ohne_| _ohne_ | für zB 80MHz lautet die Eingabe `-f 80M` | **ja**
