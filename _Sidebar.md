@@ -6,6 +6,7 @@
     * [Installation](https://github.com/Schrolli91/BOSWatch/wiki/de%3AInstallation)
     * [Konfiguration](https://github.com/Schrolli91/BOSWatch/wiki/de%3AKonfiguration)
     * [Nutzung](https://github.com/Schrolli91/BOSWatch/wiki/de%3ANutzung)
+    * [Regex-Beispiele](https://github.com/Schrolli91/BOSWatch/wiki/Regex-Beispiele/)
 
 * [Plugins](https://github.com/Schrolli91/BOSWatch/wiki/de:Plugins)
     * [MySQL](https://github.com/Schrolli91/BOSWatch/wiki/de%3APlugins%3AMySQL)
