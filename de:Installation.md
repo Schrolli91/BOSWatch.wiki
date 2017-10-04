@@ -32,4 +32,13 @@ Die zum Empfang verwendeten DVB-T-Sticks haben produktionsbedingt einen gewissen
 Eine sehr gute Anleitung zum Kalibrieren des Sticks ist unter [dieser Adresse](https://www.turais.de/ein-rtl_sdr-mit-kalibrate-sdr-kalibrieren/) beschrieben.
 
 ## Installation als Service
-to_do
+
+Die Verwendung eines Linux-Service wird empfohlen, um eine Nutzung auch ohne Anmeldung an der Konsole zu ermöglichen.
+
+Die dazu notwendigen Dateien befinden sich ab Version 2.2 im Unterordner `service`. 
+
+Vor der Installation ist die Datei `boswatch.service` anzupassen (Zeile 7), zum Beispiel mittels `nano boswatch.service`; dort sind Frequenz und gewünschte Decoder anzugeben. 
+
+Das Installationsskript wird mit dem Befehl `sudo bash install_service.sh` aufgerufen. 
+
+Die Installation erfolgt auswahlgesteuert, so ist sowohl die Installation als auch die Deinstallation mithilfe des Skripts möglich.
