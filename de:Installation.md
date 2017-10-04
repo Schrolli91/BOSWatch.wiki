@@ -6,11 +6,7 @@ Zunächst wird das aktuelle Installationsskript heruntergeladen:
  
 `wget https://github.com/Schrolli91/BOSWatch/raw/master/install.sh`
 
-Im Anschluss wird das Skript ausführbar gemacht
-
-`sudo chmod +x install.sh`
-
-und mit dem Kommando
+Im Anschluss wird das Skript mit dem Kommando
 
 `sudo bash install.sh`
 
