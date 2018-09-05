@@ -16,5 +16,4 @@ Sms77 | SMS versenden (Webdienst) |  :white_check_mark: |  :white_check_mark: | 
 firEmergency | Daten für firEmergency bereistellen |  :x: |  :white_check_mark: |  :white_check_mark: 
 httpRequest | Einen http-Request aufrufen |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
 jsonSocket| Daten mittels Socket im JSON-Format bereitstellen | :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
-notifyMyAndroid | Daten via notifyMyAndroid versenden |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: 
 [yowsup](de:Plugins:yowsup) | Daten via yowsup (Agent für WhatsApp) versenen | :white_check_mark: | :white_check_mark: | :white_check_mark:
