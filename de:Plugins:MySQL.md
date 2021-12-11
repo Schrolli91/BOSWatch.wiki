@@ -6,8 +6,10 @@ Realisiert die Anbindung an eine mySQL-Datenbank.
 
 Für den Betrieb des Plugins sind folgende Voraussetzungen zu schaffen:
 
-1. mySQL installieren: `sudo apt-get install mysql-server` - das root-Passwort bitte merken
+1. MySQL installieren: `sudo apt-get install mysql-server` - das root-Passwort bitte merken
 2. Die Datei `plugins/MySQL/boswatch.sql` einspielen: `mysql --host=localhost --user=root --password=PASSWORT -vvf datenbank_name < boswatch.sql`
+
+Hinweis: Beim Einspielen der Datenbank-Datei wird das Passwort für den Benutzer 'boswatch' auf 'root' gesetzt.
 
 ## Funktionsweise
 
