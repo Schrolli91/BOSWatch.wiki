@@ -39,6 +39,12 @@ Die dazu notwendigen Dateien befinden sich ab Version 2.2 im Unterordner `servic
 
 Vor der Installation ist die Datei `boswatch.service` anzupassen (Zeile 7), zum Beispiel mittels `nano boswatch.service`; dort sind Frequenz und gewünschte Decoder anzugeben. 
 
+Zum übergeben der gewünschten Parameter sind unter anderem folgende Kürzel in der Zeile 7 hinten anzuhängen bzw. zu modifizieren:
+* -f (= Frequenz, danach der Wert der Frequenz. Trennung mit **PUNKT**, nicht mit Komma. Das M am Ende bedeutet die Frequenz in **M**Hz. Für kHz entsprechend "k" verwenden)
+* -a (= Welcher Decoder verwendet werden soll. Möglich sind u.A.: FMS ZVEI POC512 POC1200 POC2400)
+* -e (= Korrekturwert für den Frequenzdrift des benutzten Stick. Siehe "Voraussetzungen" zum ermitteln des Korrekturwert.
+* -g (= Gain, also die Verstärkung des Signals. **Optionaler** Wert. Kann ggf. den Empfang verbessern. Allerdings führt zu hoher Gain möglicherweise auch zur unmöglichen Auswertung, da die Signale zu verzerrt werden)
+
 Das Installationsskript wird mit dem Befehl `sudo bash install_service.sh` aufgerufen. 
 
 Die Installation erfolgt auswahlgesteuert, so ist sowohl die Installation als auch die Deinstallation mithilfe des Skripts möglich.
